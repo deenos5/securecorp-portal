@@ -1,0 +1,199 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f6fb;
+  margin:0;
+  color:#222;
+}
+.header{
+  background:#1f2a44;
+  color:white;
+  padding:14px 20px;
+}
+.header h1{ margin:0; font-size:20px; }
+.container{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+.nav{
+  margin-top:10px;
+}
+.nav a{
+  color:#cfe0ff;
+  text-decoration:none;
+  margin-right:12px;
+  font-weight:bold;
+}
+.nav a:hover{ text-decoration:underline; }
+.btn{
+  background:#2d6cdf;
+  border:none;
+  color:white;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.btn:hover{ opacity:.9; }
+.input, textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #cfd6e6;
+  border-radius:8px;
+  margin-top:6px;
+}
+label{ font-weight:bold; }
+.card{
+  border:1px solid #e6e8ef;
+  border-radius:10px;
+  padding:14px;
+  margin:12px 0;
+  background:#fbfcff;
+}
+.small{ color:#666; font-size:13px; }
+.error{ color:#b00020; }
+.success{ color:#0b7a2c; }
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:14px;
+}
+.kpi{
+  border-radius:14px;
+  padding:16px;
+  color:white;
+  box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+.kpi h3{ margin:0 0 6px 0; font-size:15px; opacity:.95; }
+.kpi .big{ font-size:26px; font-weight:800; }
+.kpi .small{ color:rgba(255,255,255,.85); }
+.kpi.blue{ background:linear-gradient(135deg,#2d6cdf,#1aa7ff); }
+.kpi.green{ background:linear-gradient(135deg,#17a34a,#6ee7b7); }
+.kpi.purple{ background:linear-gradient(135deg,#7c3aed,#c084fc); }
+.kpi.orange{ background:linear-gradient(135deg,#f97316,#fbbf24); }
+
+.icon{
+  width:18px; height:18px;
+  vertical-align:-3px;
+  margin-right:8px;
+}
+.badge{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:999px;
+  background:#eef2ff;
+  color:#3730a3;
+  font-size:12px;
+  font-weight:700;
+}
+hr.soft{ border:none; border-top:1px solid #edf0f6; margin:18px 0; }
+/* ===== BUTTON EFFECTS ===== */
+.btn{
+  background: linear-gradient(135deg,#2d6cdf,#1aa7ff);
+  border:none;
+  color:white;
+  padding:10px 16px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  transition: all 0.25s ease;
+  display:inline-block;
+}
+
+.btn:hover{
+  transform: translateY(-3px);
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+  opacity:0.95;
+}
+
+.btn:active{
+  transform: translateY(0px);
+}
+
+/* ===== CARD HOVER ===== */
+.card{
+  border:1px solid #e6e8ef;
+  border-radius:14px;
+  padding:18px;
+  margin:14px 0;
+  background:white;
+  transition: all 0.25s ease;
+}
+
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+/* Special login card */
+.login-card{
+  border:2px solid #2d6cdf;
+  background:linear-gradient(135deg,#eef4ff,#ffffff);
+}
+/* ===== Page fade-in ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.container{ animation: fadeInUp .45s ease both; }
+
+/* ===== Subtle animated background ===== */
+@keyframes bgMove {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+body{
+  background: linear-gradient(120deg, #f4f6fb, #eef4ff, #f7fbff);
+  background-size: 200% 200%;
+  animation: bgMove 14s ease infinite;
+}
+
+/* ===== Navbar underline animation ===== */
+.nav a{
+  position: relative;
+  padding-bottom: 6px;
+}
+.nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0%;
+  height:2px;
+  background:#cfe0ff;
+  transition: width .25s ease;
+}
+.nav a:hover::after{
+  width:100%;
+}
+
+/* ===== Glowing admin badge ===== */
+.badge.admin-glow{
+  background: rgba(255,255,255,.12);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.25);
+  box-shadow: 0 0 12px rgba(120, 180, 255, .55);
+  animation: glowPulse 2.2s ease-in-out infinite;
+}
+@keyframes glowPulse{
+  0%,100%{ box-shadow: 0 0 10px rgba(120,180,255,.45); }
+  50%    { box-shadow: 0 0 18px rgba(120,180,255,.75); }
+}
+
+/* ===== Animated number counter styling ===== */
+.counter{
+  display:inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== Active nav link ===== */
+.nav a.active{
+  color: #ffffff;
+  opacity: 1;
+}
+.nav a.active::after{
+  width: 100%;
+}
